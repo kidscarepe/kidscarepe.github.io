@@ -10,6 +10,6 @@ automatica: true
 fonte: "www.gov.br"
 link_fonte: "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia"
 fonte_id: a62516d50b7bec26
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
