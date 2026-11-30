@@ -10,6 +10,6 @@ automatica: true
 fonte: "Folha PE"
 link_fonte: "https://www.folhape.com.br/noticia/amp/526301/ong-arco-lanca-cartilha-gratuita-sobre-prevencao-ao-hiv-e-outras-ists/"
 fonte_id: ff20c2ecb305f176
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
