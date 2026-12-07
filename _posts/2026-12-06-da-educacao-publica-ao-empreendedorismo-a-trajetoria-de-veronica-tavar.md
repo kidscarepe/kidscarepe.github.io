@@ -10,6 +10,6 @@ automatica: true
 fonte: "Taís Paranhos"
 link_fonte: "https://www.taisparanhos.com.br/2026/12/da-educacao-publica-ao-empreendedorismo.html"
 fonte_id: 37ee9cb2bce1f766
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
