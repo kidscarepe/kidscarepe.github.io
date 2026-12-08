@@ -10,6 +10,6 @@ automatica: true
 fonte: "Folha PE"
 link_fonte: "https://www.folhape.com.br/noticia/amp/528266/abecc-conquista-podios-no-mundial-escolar-sub-18-e-destaca-talentos/"
 fonte_id: 2710daa9e630db12
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
