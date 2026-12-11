@@ -10,6 +10,6 @@ automatica: true
 fonte: "THMais"
 link_fonte: "https://thmais.com.br/cidades/joao-pessoa/policia-joao-pessoa/jovem-assassinado-tiros-condominio-porto-resort-gramame-joao-pessoa/"
 fonte_id: dcf27bd059f582a0
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 

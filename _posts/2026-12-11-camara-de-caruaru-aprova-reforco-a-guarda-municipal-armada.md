@@ -10,6 +10,6 @@ automatica: true
 fonte: "Rádio Cidade 99.7 FM"
 link_fonte: "https://cidade997.com.br/camara-de-caruaru-aprova-reforco-a-guarda-municipal-armada/"
 fonte_id: 0703c3db7fb622d4
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 Sessão aprovou 12 projetos de lei, incluindo mudanças no estatuto da Guarda Municipal, além de discussões sobre educação, saúde e infraestrutura urbana.
