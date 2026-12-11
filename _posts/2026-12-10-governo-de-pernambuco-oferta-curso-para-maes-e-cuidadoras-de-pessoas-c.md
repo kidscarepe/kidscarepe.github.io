@@ -10,6 +10,6 @@ automatica: true
 fonte: "LeiaJá"
 link_fonte: "https://www.leiaja.com/carreiras/2026/12/10/governo-de-pernambuco-oferta-curso-para-maes-e-cuidadoras-de-pessoas-com-tea/"
 fonte_id: d60009f0ec778030
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
