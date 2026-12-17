@@ -10,6 +10,6 @@ automatica: true
 fonte: "PBNews"
 link_fonte: "https://pbnews.com.br/noticia/62752/novotel-recife-marina-celebra-a-chegada-de-2027-com-show-de-nena-queiroga-e-experiencia-exclusiva-de-reveillon"
 fonte_id: e79a7f367c850f2f
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
