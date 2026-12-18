@@ -10,6 +10,6 @@ automatica: true
 fonte: "Atricon"
 link_fonte: "https://atricon.org.br/blog/portal-g1-acordo-mediado-pelo-tce-pe-gera-economia-de-r-725-milhoes-a-petrolina/"
 fonte_id: 7a01461d6b14edc0
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
