@@ -10,6 +10,6 @@ automatica: true
 fonte: "Arena de Notícias"
 link_fonte: "https://arenadenoticias.com.br/noticia/190491/centro-tea-paulista-promove-programacao-especial-de-ferias-para-criancas-e-familias"
 fonte_id: 4b9e673dd87d0c52
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
