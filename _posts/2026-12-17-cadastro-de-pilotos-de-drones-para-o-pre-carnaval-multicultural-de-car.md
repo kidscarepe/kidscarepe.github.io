@@ -10,6 +10,6 @@ automatica: true
 fonte: "Inteligência Brasil Imprensa"
 link_fonte: "https://ibi.ong.br/noticia/275535/cadastro-de-pilotos-de-drones-para-o-pre-carnaval-multicultural-de-caruaru-2027-segue-ate-15-de-janeiro"
 fonte_id: 1dd6754c4703a731
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
