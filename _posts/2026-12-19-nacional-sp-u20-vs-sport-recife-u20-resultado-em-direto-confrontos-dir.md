@@ -10,6 +10,6 @@ automatica: true
 fonte: "Sofascore"
 link_fonte: "https://www.sofascore.com/pt-pt/football/match/sport-recife-u20-nacional-sp-u20/NrObsbIid"
 fonte_id: 4e1c59a39335a5bc
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
