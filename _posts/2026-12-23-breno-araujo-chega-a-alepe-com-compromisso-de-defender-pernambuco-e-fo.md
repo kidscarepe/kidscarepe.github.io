@@ -10,6 +10,6 @@ automatica: true
 fonte: "Blog do Alberes Xavier"
 link_fonte: "https://www.blogdoalberesxavier.com/noticias/88131/breno-araujo-chega-a-alepe-com-compromisso-de-defender-pernambuco-e-fortalecer-a-representatividade-do-sertao"
 fonte_id: 63890900f109bc9f
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
