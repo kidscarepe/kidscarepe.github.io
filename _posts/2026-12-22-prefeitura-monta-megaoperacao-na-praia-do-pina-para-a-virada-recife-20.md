@@ -10,6 +10,6 @@ automatica: true
 fonte: "Blog do Alberes Xavier"
 link_fonte: "https://www.blogdoalberesxavier.com/noticias/88047/prefeitura-monta-megaoperacao-na-praia-do-pina-para-a-virada-recife-2027"
 fonte_id: c7847168c337504f
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
