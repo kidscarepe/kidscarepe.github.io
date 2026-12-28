@@ -10,6 +10,6 @@ automatica: true
 fonte: "LeiaJá"
 link_fonte: "https://www.leiaja.com/noticias/2026/12/24/suspeito-de-atirar-em-agente-da-policia-federal-no-recife-morre-em-confronto-com-a-rota-em-sp/"
 fonte_id: 51837c4a0ab10506
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
