@@ -10,6 +10,6 @@ automatica: true
 fonte: "REDE BRASIL DE TELEVISÃO"
 link_fonte: "https://rbtv.com.br/noticia/47057/centro-tea-paulista-divulga-cronograma-de-oficinas-esportivas-pedagogicas-e-de-arteterapia-para-o-inicio-de-2027"
 fonte_id: cb13c25d226812ff
-foto_tentativas: 2
+foto_tentativas: 3
 ---
 
